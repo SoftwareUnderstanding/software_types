@@ -102,7 +102,7 @@ Example A (JSON-LD): An application named [WIDOCO](https://github.com/dgarijo/Wi
     "@context": [
         "https://w3id.org/codemeta/4.0",
         "https://schema.org/version/latest/schemaorg-current-https.jsonld",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@type": "SoftwareSourceCode",
     "name": "WIDOCO",
@@ -132,7 +132,7 @@ Example B: A python package ([Chowlk](https://github.com/oeg-upm/Chowlk)) can be
     "@context": [
         "https://w3id.org/codemeta/4.0",
         "https://schema.org/version/latest/schemaorg-current-https.jsonld",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@type": "SoftwareSourceCode",
     "name": "Chowlk",
