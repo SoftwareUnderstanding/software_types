@@ -14,7 +14,7 @@ curl -sH "accept:text/turtle" -L https://w3id.org/software-types
 
 Different releases have their own version. For example:
 ```
-curl -sH "accept:text/turtle" -L https://w3id.org/software-types/1.0.0/
+curl -sH "accept:text/turtle" -L https://w3id.org/software-types/2.0.0/
 ```
 
 ## Introduction
@@ -100,8 +100,8 @@ Example A (JSON-LD): An application named [WIDOCO](https://github.com/dgarijo/Wi
 ```json
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/releases/13.0/schemaorgcontext.jsonld",
+        "https://w3id.org/codemeta/4.0",
+        "https://schema.org/version/latest/schemaorg-current-https.jsonld",
         "https://w3id.org/software-types"
     ],
     "@type": "SoftwareSourceCode",
@@ -130,8 +130,8 @@ Example B: A python package ([Chowlk](https://github.com/oeg-upm/Chowlk)) can be
 ```json
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/releases/13.0/schemaorgcontext.jsonld",
+        "https://w3id.org/codemeta/4.0",
+        "https://schema.org/version/latest/schemaorg-current-https.jsonld",
         "https://w3id.org/software-types"
     ],
     "@type": "SoftwareSourceCode",
