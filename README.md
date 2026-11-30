@@ -4,7 +4,7 @@ Schema.org profile for specifying software application types, used for software 
 
 **Authors**: Maarten van Gompel and Daniel Garijo
 
-**Profile available at**: [https://w3id.org/software-types](https://w3id.org/software-types)
+**Profile available at**: [https://w3id.org/software-types/2.0.0](https://w3id.org/software-types/2.0.0)
 
 **Supported serializations**: [JSON-LD](software-types.jsonld) (`application/ld+json`), [Turtle](software-types.ttl) (`text/turtle`) and HTML (this readme). See the code snippet below for an example on how to retrieve the profile in Turtle with a `curl` command:
 
