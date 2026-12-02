@@ -4,7 +4,7 @@ Schema.org profile for specifying software application types, used for software 
 
 **Authors**: Maarten van Gompel and Daniel Garijo
 
-**Profile available at**: [https://w3id.org/software-types](https://w3id.org/software-types)
+**Profile available at**: [https://w3id.org/software-types/2.0.0](https://w3id.org/software-types/2.0.0)
 
 **Supported serializations**: [JSON-LD](software-types.jsonld) (`application/ld+json`), [Turtle](software-types.ttl) (`text/turtle`) and HTML (this readme). See the code snippet below for an example on how to retrieve the profile in Turtle with a `curl` command:
 
@@ -14,7 +14,7 @@ curl -sH "accept:text/turtle" -L https://w3id.org/software-types
 
 Different releases have their own version. For example:
 ```
-curl -sH "accept:text/turtle" -L https://w3id.org/software-types/1.0.0/
+curl -sH "accept:text/turtle" -L https://w3id.org/software-types/2.0.0/
 ```
 
 ## Introduction
@@ -100,9 +100,9 @@ Example A (JSON-LD): An application named [WIDOCO](https://github.com/dgarijo/Wi
 ```json
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/releases/13.0/schemaorgcontext.jsonld",
-        "https://w3id.org/software-types"
+        "https://w3id.org/codemeta/4.0",
+        "https://schema.org/version/latest/schemaorg-current-https.jsonld",
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@type": "SoftwareSourceCode",
     "name": "WIDOCO",
@@ -130,9 +130,9 @@ Example B: A python package ([Chowlk](https://github.com/oeg-upm/Chowlk)) can be
 ```json
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://raw.githubusercontent.com/schemaorg/schemaorg/main/data/releases/13.0/schemaorgcontext.jsonld",
-        "https://w3id.org/software-types"
+        "https://w3id.org/codemeta/4.0",
+        "https://schema.org/version/latest/schemaorg-current-https.jsonld",
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@type": "SoftwareSourceCode",
     "name": "Chowlk",
